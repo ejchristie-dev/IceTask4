@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">IceTask4</string>
+    <string name="monday_spending">Monday Spending</string>
+    <string name="tuesday_spending">Tuesday Spending</string>
+    <string name="wednesday_spending">Wednesday Spending</string>
+    <string name="thursday_spending">Thursday Spending</string>
+    <string name="friday_spending">Friday Spending</string>
+    <string name="weekly_budget_limit">Weekly Budget Limit</string>
+    <string name="analyze_weekly_budget">Analyze Weekly Budget</string>
+    <string name="weekly_budget_results">Weekly Budget Results</string>
+</resources>
